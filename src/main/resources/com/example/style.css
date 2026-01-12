@@ -1,0 +1,55 @@
+.root {
+  -fx-font-family: "Segoe UI", Arial, sans-serif;
+}
+
+/* Container */
+.form-container {
+  -fx-background-color: #ffffff;
+  -fx-border-radius: 12;
+  -fx-background-radius: 12;
+  -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.15), 12, 0, 0, 4);
+}
+
+/* Label */
+.form-label {
+  -fx-font-size: 13px;
+  -fx-font-weight: bold;
+  -fx-text-fill: #333333;
+}
+
+/* Input */
+.form-input {
+  -fx-pref-width: 220;
+  -fx-background-radius: 8;
+  -fx-border-radius: 8;
+  -fx-border-color: #d0d0d0;
+  -fx-padding: 6 10 6 10;
+}
+
+.form-input:focused {
+  -fx-border-color: #4a90e2;
+  -fx-border-width: 1.5;
+}
+
+/* Button */
+.btn-primary {
+  -fx-background-color: #4a90e2;
+  -fx-text-fill: white;
+  -fx-font-weight: bold;
+  -fx-background-radius: 8;
+  -fx-padding: 8 16 8 16;
+}
+
+.btn-primary:hover {
+  -fx-background-color: #357abd;
+}
+
+.btn-primary:pressed {
+  -fx-background-color: #2d5f9e;
+}
+
+/* Checkbox & Radio */
+.check-box,
+.radio-button {
+  -fx-text-fill: #444;
+}

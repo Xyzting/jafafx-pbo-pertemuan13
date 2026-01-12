@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.RadioButton?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.control.CheckBox?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.control.PasswordField?>
+
+<VBox alignment="CENTER"
+  spacing="30"
+  xmlns="http://javafx.com/javafx/8.0.171"
+  xmlns:fx="http://javafx.com/fxml/1"
+  fx:controller="com.example.SecondaryController"
+  style="-fx-background-color: #f4f6f8;">
+
+  <!-- padding luar -->
+  <padding>
+    <Insets top="40" right="40" bottom="40" left="40" />
+  </padding>
+
+  <GridPane hgap="20" vgap="16"
+    style="
+                -fx-background-color: #ffffff;
+                -fx-background-radius: 14;
+                -fx-border-radius: 14;
+                -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.15), 14, 0, 0, 6);
+                -fx-font-family: 'Segoe UI';
+              ">
+
+    <padding>
+      <Insets top="30" right="30" bottom="30" left="30" />
+    </padding>
+
+    <!-- Nama -->
+    <Label text="Nama"
+      style="-fx-font-weight: bold;"
+      GridPane.columnIndex="0"
+      GridPane.rowIndex="0" />
+
+    <TextField fx:id="tfNama"
+      promptText="Masukkan Nama"
+      style="
+                     -fx-pref-width: 260;
+                     -fx-background-radius: 8;
+                     -fx-border-radius: 8;
+                   "
+      GridPane.columnIndex="1"
+      GridPane.rowIndex="0" />
+
+    <!-- Password -->
+    <Label text="Password"
+      style="-fx-font-weight: bold;"
+      GridPane.columnIndex="0"
+      GridPane.rowIndex="1" />
+
+    <PasswordField fx:id="pfPassword"
+      promptText="Masukkan Password"
+      style="
+                         -fx-pref-width: 260;
+                         -fx-background-radius: 8;
+                         -fx-border-radius: 8;
+                       "
+      GridPane.columnIndex="1"
+      GridPane.rowIndex="1" />
+
+    <!-- Jurusan -->
+    <Label text="Jurusan"
+      style="-fx-font-weight: bold;"
+      GridPane.columnIndex="0"
+      GridPane.rowIndex="2" />
+
+    <ComboBox fx:id="cbJurusan"
+      promptText="Pilih Jurusan"
+      style="-fx-pref-width: 260;"
+      GridPane.columnIndex="1"
+      GridPane.rowIndex="2" />
+
+    <!-- Jenis Kelamin -->
+    <Label text="Jenis Kelamin"
+      style="-fx-font-weight: bold;"
+      GridPane.columnIndex="0"
+      GridPane.rowIndex="3" />
+
+    <HBox spacing="20"
+      GridPane.columnIndex="1"
+      GridPane.rowIndex="3">
+      <RadioButton fx:id="rbL" text="Laki-laki" />
+      <RadioButton fx:id="rbP" text="Perempuan" />
+    </HBox>
+
+    <!-- Checkbox -->
+    <CheckBox fx:id="cbSetuju"
+      GridPane.columnIndex="1"
+      GridPane.rowIndex="4" />
+
+    <!-- Button -->
+    <Button text="Simpan"
+      fx:id="btnSimpan"
+      onAction="#handleSimpan"
+      style="
+                  -fx-background-color: #4a90e2;
+                  -fx-text-fill: white;
+                  -fx-font-weight: bold;
+                  -fx-background-radius: 8;
+                  -fx-padding: 10 24;
+                "
+      GridPane.columnIndex="1"
+      GridPane.rowIndex="5" />
+
+  </GridPane>
+</VBox>
